@@ -119,3 +119,17 @@
 | ANN | Artificial Neural Network | 人工神经网络（第 15 期；另见 MTL-ANN） |
 | BTE | Boltzmann Transport Equation | （声子）玻尔兹曼输运方程：亚连续尺度导热的控制方程（第 15 期线索条目） |
 | SS-PCM | Solid–Solid Phase Change Material | 固-固相变材料：相变不经液相，无泄漏与封装问题（第 15 期） |
+| RTD | Resistance Temperature Detector | 热电阻温度传感器，可内嵌在热测试载体中做原位测温（第 16 期）|
+| TTV | Thermal Test Vehicle | 热测试载体，模拟芯片发热的标准试件（第 16 期）|
+| BLT | Bond Line Thickness | 键合层厚度，TIM 装配后的实际厚度（第 16 期）|
+| CTE | Coefficient of Thermal Expansion | 热膨胀系数，与封装翘曲直接相关（第 16 期）|
+| TEC | Thermoelectric Cooling / Cooler | 热电制冷（帕尔贴），可双向加热/制冷（第 16 期）|
+| COP | Coefficient of Performance | 性能系数，制冷量与耗功之比（第 16 期）|
+| EHD | Electrohydrodynamic | 电流体动力，以电场驱动介电液流动（第 16 期）|
+| TCC | Thermal Contact Conductance | 接触热导，界面单位面积传热能力（第 16 期）|
+| LHS | Latin Hypercube Sampling | 拉丁超立方抽样，多参数实验/仿真取样法（第 16 期）|
+| QSFP-DD / QSFP-28 | Quad Small Form-factor Pluggable Double Density / 28 | 光模块封装规格（第 16 期）|
+| MOR | Model Order Reduction | 模型降阶，用于紧凑热模型（第 16 期）|
+| PF | Pin-Finned (surface) | 针肋面（第 16 期，与既有 Fc 场协同判据无关）|
+| S-SVW-Mchs | Short Stepwise Varying Width Microchannel heat sink | 短阶梯变宽微通道热沉（第 16 期）|
+| Tesla 阀 | Tesla valve | 无活动件的单向流阻结构，用于微流道整流（第 16 期）|
