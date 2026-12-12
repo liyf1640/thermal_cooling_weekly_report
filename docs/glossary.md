@@ -133,3 +133,12 @@
 | PF | Pin-Finned (surface) | 针肋面（第 16 期，与既有 Fc 场协同判据无关）|
 | S-SVW-Mchs | Short Stepwise Varying Width Microchannel heat sink | 短阶梯变宽微通道热沉（第 16 期）|
 | Tesla 阀 | Tesla valve | 无活动件的单向流阻结构，用于微流道整流（第 16 期）|
+| NTC | Negative Temperature Coefficient (thermistor) | 负温度系数热敏电阻，本期用于功率模块片上测温（第 17 期）|
+| PEC | Performance Evaluation Criterion | 性能评价准则，权衡换热增益与流阻代价（第 10 期起沿用，第 17 期再现）|
+| CSAM | Cold Spray Additive Manufacturing | 冷喷涂增材制造，固态沉积、不熔化基材（第 17 期，候选未收）|
+| GNP | Graphene Nanoplatelets | 石墨烯纳米片（第 17 期，候选未收）|
+| LP-DED | Laser Powder Directed Energy Deposition | 激光送粉定向能量沉积（第 17 期，候选未收）|
+| WEDM | Wire Electrical Discharge Machining | 电火花线切割（第 17 期，挂账条目）|
+| IDETC-CIE | International Design Engineering Technical Conferences and Computers and Information in Engineering Conference | ASME 设计工程技术会议（第 17 期）|
+| IMECE | International Mechanical Engineering Congress and Exposition | ASME 国际机械工程大会（第 17 期）|
+
