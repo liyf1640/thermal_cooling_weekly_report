@@ -1,8 +1,8 @@
 date: 2026-12-12
 issue: 17
 window: 2026-12-06 ~ 2026-12-12
-completed: [0, 1]
-updated: 2026-12-12T14:20:02Z
+completed: [0, 1, 2, 3]
+updated: 2026-12-12T14:28:10Z
 
 ## 主代理在第 1 步额外做的事（续跑时勿重做）
 - arXiv 缺口已闭合：5 组查询（cold plate / microchannel heat sink / electronics cooling /
