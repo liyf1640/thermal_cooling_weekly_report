@@ -990,3 +990,66 @@ DC Market Insights 管道稿（2026-10-22）"Recent Developments" 节的二手�
   `10.1016/j.ijheatfluidflow.2026.110759`、`10.1016/j.ijheatmasstransfer.2026.129752`，以及 `10.1016/j.applthermaleng.2026.133678`。
   **Elsevier 诸条的共同点仍是出版商未向 Crossref 交存 abstract、OpenAlex 因此也没有，而 ScienceDirect 整域不可达 —— 不是取数方式的问题。**
   ⚠️ **止损规则仍待维护者裁定**（第 12–15 期各提请一次，本期第 5 次重提，并带 IEEE 类反例，建议见 open-items 挂账 3）。
+
+---
+
+## 第 17 期（2026-12-12）已排除 / 存疑（对抗式核验未通过或覆盖面否决，本期不采纳）
+
+### 一、产业侧：核验未通过（零原文，一个字都不写）
+
+- ❌ **Cooler Master × Aleria 的 CDU 战略合作整条**（线索称 2026-12-10，GITEX GLOBAL 迪拜）：
+  **一手与二手全部读不到，核到的事实为零。** 实测 `www.coolermaster.com`（疑似官网稿
+  `/en-global/newsroom/cooler-master-advances-global-ai-cooling-infrastructure.html`）、`tbreak.com`、
+  `businessnewsthisweek.com`、`aleria.ai`、`www.aleria.com` **全部 403 / ENOTFOUND，读到 0 字符**；
+  `prnewswire.com` 按 `Cooler Master` 与 `Aleria` 两个关键词全库检索**各只返回 5 条模糊匹配、无一条相关**
+  → **该稿不在 PR Newswire 上**。
+  ❌ **以下规格一个都追不到 URL，均不得采用**：**2.5 MW 液-液 in-row CDU**、**990 GPM**、
+  **approach 4–5 °C**、**双系统设计**、**最多 32 台联动集中管理**。
+  ⚠️ 连「官网那篇疑似稿是否即本合作稿」都未能确认，**dateline 日期亦不可知**（是否在窗内未知）。
+  **不得写成「据报道」或「厂商宣称」——厂商宣称的前提是读到了厂商原文，本条没有。**
+  下期若 `www.coolermaster.com` 加白可重核。
+
+- ❌ **Research and Markets 数据中心冷却市场「2026 年 197.8 亿美元 → 2032 年 388.3 亿美元」**
+  （2026-12-09 经 GlobeNewswire）：`www.globenewswire.com` 代理 **403**，连 header 都拿不到、读到 0 字符
+  → 按 rules 第 3 条「追不到 URL 的数字不写」**否决**。
+
+### 二、产业侧：核实了但按选稿标准不收（留档备查）
+
+- ⚪ **Carrier 获 Frost & Sullivan「2026 亚太数据中心冷却年度企业」**（PRN APAC 一手稿，
+  dateline `SINGAPORE, Dec. 10, 2026`，PRN 元数据 `datePublished 2026-12-09T21:00:00Z`，全文 3,431 字符已读完，
+  **在窗内、确为一手**）：**稿内无任何产品、规格、产能、订单或交付事实**，唯一的事实是「发了一篇获奖稿」。
+  其四个规模数字（支持全球 300 多个数据中心、100 万个以上机柜、1,000 万个实时运行数据点、50 多个国家）
+  **均为无口径、无时点、无第三方佐证的企业自述**，按 rules 第 28 条「口径含糊、读者无从判断」不上站。
+  颁奖典礼 2026-11-18；引语归属 Michael L. Gierges（Climate Solutions 亚太、中东与非洲区总裁）。
+  留档数字（裁定后可用）：QuantumLeap™ 原文定义为整合 air and liquid cooling、intelligent controls、
+  digital management tools、predictive analytics 与 lifecycle services from chip to chiller。
+  URL：https://www.prnewswire.com/apac/news-releases/carrier-named-2026-asia-pacific-data-centre-cooling-company-of-the-year-by-frost--sullivan-302962438.html
+
+- ⚪ **ALT Group CDC-20 集装箱式 AI 数据中心**（PRN 一手稿，`NEW TAIPEI CITY, Dec. 8, 2026`，
+  `Dec 08, 2026, 08:00 ET`，全文 6,957 字符读取 4,500 字符）：**风冷集装箱，液冷相关度低，不收。**
+  留档厂商标称规格（裁定后可用）：20 英尺集装箱，最多 **32 张 NVIDIA B300**；两个机柜各 **30 kW**、
+  整柜 **60 kW**；总功耗 **87 kW**；制冷量 **100.3 kW（28.7 RT）**，**风冷、无需接水**；出厂周期 **12 周**。
+  ❌ **稿内以下第三方数字按 rules 第 4 条一律不引用**（厂商稿内对第三方的二手转述）：
+  Uptime Institute 2026 Global Data Center Survey 的「11 kW 众数 / 7.8 kW 均值」及据此算出的「约为行业常规 2.7 倍」、
+  ERCOT 474 GW、BloombergNEF 204/294 GW、Data Center Watch「2026 年一季度至少 75 个项目、逾 1,300 亿美元延期或取消」。
+  URL：https://www.prnewswire.com/news-releases/the-next-gen-answer-containerized-ai-data-center-a-new-option-for-ai-infrastructure-302951694.html
+
+- ⚪ **Supermicro DCBBS × SuperCloud「保证 99.9% 正常运行时间」**（2026-12-10，SAN JOSE，已读 4,500/10,264 字符）：
+  全篇为托管服务与软件控制面，**无任何冷却规格或液冷内容**，非散热主题，不收。
+
+### 三、Dell'Oro 条的隔离确认与不可引部分（本期唯一进「前瞻分析」的条目）
+
+- 🟢 **已确认与第 1 期整组排除的那组 Dell'Oro 数字相互独立**：被排除组的 URL 为
+  `delloro.com/news/data-center-liquid-cooling-market-to-approach-7-billion-by-2029-as-ai-deployments-accelerate/`，
+  本期条目为 `delloro.com/newsroom/data-center-liquid-cooling-market-forecast-2030/`
+  —— **不同报告、不同发布、不同口径**，两个源（PRN 6,771 字符全文 + 官网 9,678 字符）均已直读、正文逐句一致。
+- ⚠️ **铁律重申**：第 1 期排除组（2025 年近 30 亿美元 / 2029 年约 70 亿美元 / 冷板占约 47%）**整组永久不采用**。
+  本期成稿**未**拿旧组数字作对照、作增幅、作「上调」叙述；口径变化只用 Dell'Oro 本次自己的措辞
+  （`comprehensive resizing of the market`）交代。
+- ❌ **本期不得从 Dell'Oro 稿引用的二手转述**（rules 第 4 条，分析师稿内对第三方的转述）：
+  **Eaton 收购 Boyd Thermal**（该笔交易 `reported-index.md` 中未见，**本期不得凭本稿新报**）、
+  Ecolab 收购 CoolIT Systems 与 Trane Technologies 收购 LiquidStack（本刊此前已从一手源报过，
+  若要提须引那些一手源）、**Johnson Controls 领投 Accelsius B 轮**、**Carrier 加入 ZutaCore C 轮**、
+  **Google OCP Deschutes 规范**、**NVIDIA Vera Rubin 45 °C 温水冷却**、
+  **Microsoft Maia sidekick 与 Meta Catalina 机架的定制 L2A 设计**。
+  （其中 approach 温度 2–3 °C 这一项可引 Dell'Oro 自己的判断，但**不得把 Deschutes / Vera Rubin 带进来当佐证**。）

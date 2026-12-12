@@ -1230,3 +1230,124 @@
     Compal SGX30-2（11-30，**风冷**，与液冷无关）、5C 的 NVIDIA 合作博客（11-20，无数字）。
     **本期「前瞻分析」节只收 Fortune Business Insights 一条**；TrendForce 的 8300 亿美元资本开支与 JLL 的 103→200 GW
     **均系经 MES 稿转述的二手口径，按 rules 第 4 条未引用**；Frost & Sullivan 的 HVAC 设备市场数字属建筑 HVAC，不在覆盖面内。
+
+## 第 17 期（2026-12-12）
+
+**第 16 期挂账回应（逐条）**：
+
+1. 🟢 **THERMINIC 2026 / ESTC 2026 整批里摘要为 null 的条目** → **本期全部重试完毕，该批次就此结清，不再挂账。**
+   本期逐条重试 OpenAlex 单篇端点，**11 条摘要已全部可取**（`11779742`、`11779806`、`11779804`、`11779807`、
+   `11779754`、`11779760`、`11779787`、`11779729`、`11779785`、`11779765`、`11779745`）。
+   但按 rules 第 11 条逐条查重后，**本期无一条可收**：
+   - **已上站、按去重剔除 6 条**：`11779729`、`11779765`、`11779785`、`11779804` 第 16 期已作线索条上站；
+     `11779742`、`11779760` 第 16 期已作论文卡上站；`11779745` 第 16 期已作论文卡上站。
+   - **第 16 期已按覆盖面否决 3 条**：`11779806`、`11779807`、`11779787`（摘要无 chip / electronics /
+     cold plate / heat sink 字面、被冷却对象未指明）。**本期主代理独立复读摘要，判断与第 16 期一致，不翻案。**
+   - **第 16 期已判零数字未收 1 条**：`11779754`（半导体开关参数化 MOR 紧凑热模型，Politecnico di Milano ×
+     ABB S.p.A.）—— 本期取到的完整摘要确为 5 句、零量化数字，维持不收。
+   📎 **经验记档**：「IEEE 类隔期重试」策略**已完整兑现**——该批 created 2026-11-19 的条目在第 15 期取到 4 条、
+   第 16 期取到 7 条、本期全部可取（间隔约 23 天）。**此策略可视为已验证，建议写入 scout 标准动作。**
+
+2. **第 16 期已刊条目中的「待确认」项（取到即补记）** → **本期未重试，按既定动作执行。**
+   既定动作为「仅在相应出版商域恢复可达时重试；不反复挂账」。本期实测 `www.sciencedirect.com`、
+   `ieeexplore.ieee.org`、`www.mdpi.com`、`iopscience.iop.org`、`www.nature.com`、`onlinelibrary.wiley.com`、
+   `asmedigitalcollection.asme.org`、`www.researchsquare.com`、`ssrn.com` **全部仍不可达**（代理 403 / 000），
+   故各组待确认项均未动。
+
+3. 🔴 **三条覆盖面通则 → 维护者仍未裁定，本期第 3 次重提（(a) 项为第 5 次）。**
+   - **(a)「液冷微通道热沉（MCHS）」这一器件类别本身是否即构成「电子散热」**（第 13 期首提，本期第 5 次重提）。
+     **本期直接撞上这条口径**：`10.1115/imece-india2026-188113`（IIT Bombay 非均匀多微通道热沉）
+     摘要末句明写 `for high heat flux electronic cooling applications` → **有电子散热字面，本期收为论文卡**；
+     而 scout D 回传的 `10.1016/j.applthermaleng.2026.134349`（波纹微通道二次流布局）等条目
+     **摘要零获取、标题无电子字面** → 不收。**两者的差别只在摘要措辞，正是本条请裁定的病灶。**
+   - **(b) 半导体「工艺设备」侧的冷却是否在覆盖面内**（第 14 期首提，本期第 3 次重提）。本期无新同类条目。
+   - **(c)「以作者单位 / 会议场合推定覆盖面」不可取**（第 15 期首提，本期第 2 次重提并新增一类新案）。
+     **本期新案（场合推定）**：THERMINIC 是电子器件与系统热研究专门会议，但本期维持第 16 期裁定——
+     `11779806`、`11779807`、`11779787` 虽发表于 THERMINIC，**摘要无电子散热字面即不收**。
+     请维护者确认「以发表场合推定覆盖面」与「以作者单位推定」同样不可取。
+
+4. 🔴 **Elsevier in-press 条目摘要零获取 → 本期第 3 次重试，机制未变，并新增 7 条同类。**
+   - **旧 7 条第 3 次重试仍全部 null**（HTTP 200）：`10.1016/j.applthermaleng.2026.134045`、
+     `10.1016/j.energy.2026.143202`、`10.1016/j.ijheatmasstransfer.2026.129918`、`129866`、`129924`、
+     `10.1016/j.ijthermalsci.2026.111493`、`111490`。**连同第 13 期三条与第 11 期七条，Elsevier 类已累计连续 3–4 期失败。**
+   - 🔴 **本期新增 7 条同类（全部标题高度对口、全部摘要零获取、全部未上站）** —— 这是本期最大的一块未收内容：
+     - `10.1016/j.enconman.2026.122525`（**数据中心双 CPU 两相冷板，串联与并联配置实验**，created 2026-12-10）
+       —— ⚠️ **本期标题层面最贴本刊主线的一条**
+     - `10.1016/j.ijheatmasstransfer.2026.130010`（**两相冷板多保真拓扑优化 + 轴向传热修正**，created 2026-12-08）
+     - `10.1016/j.ijthermalsci.2026.111596`（**连续曲率微肋整形降低冷板热点控制的水力功率**，created 2026-12-09）
+     - `10.1016/j.ijheatmasstransfer.2026.130004`（微通道热沉多目标拓扑优化，created 2026-12-07）
+     - `10.1016/j.applthermaleng.2026.134349`（波纹微通道二次流结构布局，created 2026-12-10）
+     - `10.1016/j.icheatmasstransfer.2026.113360`（WEDM 微纳多孔表面用于介电两相浸没冷却，created 2026-12-07）
+     - `10.1016/j.applthermaleng.2026.134402`（TEC 制冷探测器封装界面热阻演化致低温失效，created 2026-12-12）
+   **机制与前几期完全相同**：Elsevier 未向 Crossref 交存 abstract、OpenAlex 因此也没有，ScienceDirect 整域不可达。
+   **本期动作**：旧 7 条按既有建议的止损规则**结案，移出挂账**（只留 `excluded-numbers.md` 备查）；
+   新 7 条**挂账一期**，下期若 ScienceDirect 仍不可达即同样结案。
+
+5. 🔴 **`scripts/fetch_source.py` 改进建议 → 第 6 次重提。本期主代理与两名 verifier 同样全部绕开该脚本。**
+   原因与前两期相同：`from_doi()` 只打印 `published`，**不输出 `created`、`author[].sequence`、
+   OpenAlex `is_corresponding`、Crossref `affiliation[].place` / `department`，且完全不查 OpenAlex**。
+   本期**所有**学术条目的摘要唯一来源仍是 OpenAlex `abstract_inverted_index`。
+   **建议（原样重提）**：并入 `created`、`author[].sequence`、`is_corresponding`、`affiliation[].place`、
+   `affiliation[].department` 输出，并增加 OpenAlex 单篇端点回退（含摘要还原与 `raw_affiliation_strings`）。
+   ⚠️ **agent 不自行改仓库脚本**（手册未授权、属维护者决定），故连续 6 期只能重提。
+   本期用的临时脚本（会话级、未入库）：`oa.py`（OpenAlex 还原摘要）。
+
+6. 🟢 **摘要止损规则 → 本期按建议自行执行了一次，并给出完整证据。**
+   维护者连续四期未裁定。**本期的证据已足以分出两类**：
+   - **IEEE 类隔期重试：已完整验证有效**（见第 1 条，该批次 23 天内 11 条全部取到）。
+   - **Elsevier 类：机制性无解**（旧 7 条第 3 次重试仍全 null，累计 3–4 期；新 7 条同样零获取）。
+   **本期动作**：对旧 7 条 Elsevier 条目**执行结案**（移出挂账），IEEE 批次因已取全而自然结清。
+   **若维护者不同意此处置，请裁定**；否则本刊此后按此规则运行，不再逐期重提。
+
+7. 🔴 **网络白名单 → 第 4 次重提。本期取数瓶颈未变，且本期内容量直接受其限制。**
+   🟢 可达（本期实测）：`www.prnewswire.com`(200)、`www.coolitsystems.com`(200)、`api.crossref.org`、
+   `api.openalex.org`（本期无 429）、`export.arxiv.org`。
+   🔴 不可达（本期实测）：`www.sciencedirect.com`、`ieeexplore.ieee.org`、`www.mdpi.com`、`iopscience.iop.org`、
+   `www.nature.com`、`onlinelibrary.wiley.com`、`asmedigitalcollection.asme.org`、`www.researchsquare.com`、
+   `ssrn.com`、`www.businesswire.com`、`www.globenewswire.com`（均 403 / 000）；`www.datacenterdynamics.com`(403)。
+   **本期的具体损失（可直接量化，请维护者据此排序）**：
+   1. **`www.sciencedirect.com` —— 挡掉 14 条 Elsevier in-press 的摘要**（旧 7 新 7），其中至少 3 条
+      （`enconman.2026.122525` 双 CPU 两相冷板实验、`ijheatmasstransfer.2026.130010` 两相冷板拓扑优化、
+      `ijthermalsci.2026.111596` 冷板热点水力功率）**标题层面就是本刊主线**。
+      **这一个域名是本期内容稀薄的首要原因**——本期仿真与设计节只收到 2 条论文卡，
+      而仅此一域挡住的强相关条目就有 3 条以上。
+   2. `www.globenewswire.com` —— 挡掉 Research and Markets 稿，该条因此本期判否决。
+   3. `ieeexplore.ieee.org`、`www.mdpi.com`、`onlinelibrary.wiley.com`、`asmedigitalcollection.asme.org`
+      —— 挡掉各期已刊条目的待确认项复核。
+   ⚠️ **agent 未自行提议改环境网络设置**：定时跑无人值守，批准卡无人应答，且该改动影响此后全部会话，
+   属维护者决定。**本期改为在推送通知里直接点名此事**，请维护者裁定。
+
+8. **wip 存档分支累积未清理** → 🔴 **第 4 次重提，本期增至 5 条。**
+   远端现存 `wip/briefing-2026-11-07`、`-11-14`、`-11-21`、`-11-28`、`-12-05`（对应 PR 均已合并）。
+   手册第 5 步要求「PR 开成功后清理存档分支」，这些在当期均未执行。
+   **本期动作**：本期的 `wip/briefing-2026-12-12` 在 PR 开成功后按手册删除；
+   **历史 5 条不自行删除**（不属本期交付物、删分支不可逆）。
+   **请维护者确认后一并清理，或在 SKILL.md 里加一条「开工时顺带清理早于 LAST 的 wip 分支」授权 agent 顺手清理。**
+
+9. **InterPACK 2026 会后论文 DOI 复查（`ipack2026-*`）** → **第 6 次零命中。**
+   `api.crossref.org/prefixes/10.1115/works` 按 created 2026-11-29~12-12 拉取，offset 0/100/200/300/400 全拉，
+   **DOI 或标题含 ipack 的为 0 条**。会期（2026-10-26~10-29）已过去约一个半月。
+   🆕 **但同前缀本期有两条 ASME 会议论文进入窗口**（`detc2026-195024`、`imece-india2026-188113`、
+   `imece-india2026-187549`，均 created 2026-12-08）→ **说明 10.1115 前缀的会后入库确实会迟到一个多月，
+   InterPACK 仍有可能迟到出现**。建议**改为每两期查一次**（第 15 期即如此建议，维护者未裁定；本期仍按每期查）。
+
+10. **本期新挂账：7 条 Elsevier 条目（已分配卷号与文章号、摘要零获取）** —— 见上文第 4 条的新增 7 条清单。
+    ⚠️ **口径更正**：这 7 条**已分配卷号与文章号**（如 ECM 374, 122525），**不是无卷期的纯 in-press**，
+    但 `published-online` 全为 null、`author[].affiliation` 全为空数组（Elsevier 未交存任何机构串）。
+    作者姓名可写、单位一律待确认、摘要无法取得 ⇒ 只能挂账，不得入正文论文卡。
+    `10.1016/j.applthermaleng.2026.134402` 的交存姓名为「姓 名」倒序格式（`given: Wang` / `family: Chenjie` 等），
+    为 Elsevier 交存原样；**要写中文名需另有一手依据，本期无法确认**。
+11. **本期新挂账：Cooler Master × Aleria 条取不到任何原文** —— `www.coolermaster.com`、`tbreak.com`、
+    `businessnewsthisweek.com`、`aleria.ai`、`www.aleria.com` 全部 403 / ENOTFOUND，PRN 全库无此稿。
+    **下期动作**：若 `www.coolermaster.com` 加白则核一次一手稿；取不到即结案，不再挂账。
+    ⚠️ 已排除、不得复用：2.5 MW、990 GPM、approach 4–5 °C、双系统设计、最多 32 台联动（见 `excluded-numbers.md`）。
+12. **姓名 / 单位差异记档（不进「更正」节 —— 均为本期新收条目，从未上站）**：
+    - **`10.1049/pel2.70365`**（本期论文卡）：作者 2 Crossref 交存串 `AAU Energy Aalborg University` ——
+      **AAU Energy 为该校下属系/所级单元，与校名易混**，按 rules 第 2 条「同校院系名拿不准就只写到学校」，
+      站上只写 **Aalborg University**，原串字面记此。
+      作者 3 **Francesco Iannuzzo** 交存串为 **`Politecnico Di Torino`** —— 该作者长期在奥尔堡发表，
+      但**本刊按出版商交存原串写都灵理工，不按作者履历改写**（rules 第 2 条）。
+    - **`10.1115/imece-india2026-188113`**（本期论文卡）：作者 3 Crossref 原串 **`Sandip K. Saha`**，
+      OpenAlex 归一名为 `Sandip Kumar Saha` → **本期采 Crossref 交存串**。
+      三人 `affiliation[].name` 尾部均带 `, ,` 的 ASME 交存噪声，已剥除。
+    - **`10.1115/detc2026-195024`**：出版版把 arXiv 的 `interdigitated` 写作 `inter-digitated`，内容一致。
