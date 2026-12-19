@@ -1194,8 +1194,17 @@
 6. 🔴 **流程遗留：wip 存档分支累积未清理 → 第 4 次重提。**
    远端现存 `wip/briefing-2026-11-07`、`wip/briefing-2026-11-14`、`wip/briefing-2026-11-21`、`wip/briefing-2026-11-28`
    （对应 PR 均已合并），**本期增至四条**。手册第 5 步要求「PR 开成功后清理存档分支」。
-   **本期动作**：本期的 `wip/briefing-2026-12-05` 在 PR 开成功后按手册删除；**历史四条不自行删除**（不属本期交付物，且删分支不可逆）。
-   请维护者确认后一并清理，或**授权 agent 在后续期次顺手清理已合并期次的 wip 分支**（建议后者，否则每期都要重提一次）。
+   🆕 **本期查明根因：这个环境删不了远端分支，不是前几期漏做。** 第 16 期 PR 合并后实测两条路径均被拒：
+   - `gh api -X DELETE .../git/refs/heads/<branch>` → **HTTP 403「Write access to this GitHub API path is not permitted through this proxy」**
+   - `git push origin :<branch>`（与 `git push origin --delete <branch>`）→ **`fatal: the remote end hung up unexpectedly`，随后报 `Everything up-to-date`，分支仍在**
+   即**本会话只能创建/推送分支，不能删除分支**。这也解释了为什么 `briefing/2026-11-14`、`briefing/2026-11-21`、`briefing/2026-11-28`
+   三条已合并的 PR 分支同样留在远端——手册第 5 步的「PR 开成功后清理存档分支」在这个环境里**无法执行**。
+   **本期动作**：`wip/briefing-2026-12-05` 已尝试删除、被拒，**保留在远端**；历史四条同样保留。
+   **请维护者**：① 手动清理 `wip/briefing-2026-11-07` ~ `wip/briefing-2026-12-05` 五条与 `briefing/2026-11-14` ~ `briefing/2026-12-05` 四条；
+   ② 并考虑把手册第 5 步的删除动作改为「尝试一次，失败即如实记录、不重试」，避免后续期次反复在此浪费调用与重提挂账。
+   ⚠️ **对续跑检查的影响**：手册「开工第一件事」第 1 条用「存在日期晚于 LAST 的 `wip/briefing-<D>` 分支」判断是否续跑。
+   由于 wip 分支删不掉，**该判据只在「日期晚于已归档最新一期」时才成立**——第 16 期的 `wip/briefing-2026-12-05` 在第 16 期归档后日期不再晚于 LAST，
+   故不会误触发续跑。本期实测该判据工作正常（四条历史 wip 分支日期均不晚于 LAST，未误判）。
 
 7. ⚪ **InterPACK 2026 会后论文 DOI 复查（`ipack2026-*`）→ 第 6 次零命中。**
    `api.crossref.org/prefixes/10.1115/works` 按 created 2026-11-29~12-05 共 **0 条**（整个窗口内该前缀无任何新条目），
