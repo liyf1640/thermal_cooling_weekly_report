@@ -1,5 +1,5 @@
 date: 2026-12-19
 issue: 18
 window: 2026-12-13 ~ 2026-12-19
-completed: [0]
-updated: 2026-12-19T14:08:59Z
+completed: [0, 1]
+updated: 2026-12-19T14:22:05Z
