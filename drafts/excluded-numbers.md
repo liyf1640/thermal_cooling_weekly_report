@@ -1053,3 +1053,133 @@ DC Market Insights 管道稿（2026-10-22）"Recent Developments" 节的二手�
   **Google OCP Deschutes 规范**、**NVIDIA Vera Rubin 45 °C 温水冷却**、
   **Microsoft Maia sidekick 与 Meta Catalina 机架的定制 L2A 设计**。
   （其中 approach 温度 2–3 °C 这一项可引 Dell'Oro 自己的判断，但**不得把 Deschutes / Vera Rubin 带进来当佐证**。）
+
+## 第 18 期（2026-12-19）已排除 / 存疑（对抗式核验未通过或覆盖面否决，本期不采纳）
+
+### 一、产业侧：核实了但按选稿标准不收（留档备查）
+
+- ⚪ **Anax Power × Green Revolution Cooling（GRC）浸没冷却战略合作**（PRN 一手稿，dateline
+  `WHARTON, N.J. and AUSTIN, Texas, Dec. 16, 2026`，`datePublished 2026-12-16T14:00:00Z` → 09:00 ET，
+  正文 4,685 字符已读完，`SOURCE Green Revolution Cooling`）：**在窗内、确为一手，但技术路线为 GRC 单相浸没 + 余热回灌气流，
+  与本刊冷板主线不同；全文零热学数字（无温度、无 ΔT、无 PUE、无换热量、无 ATE-500 功率）；性质为合作协议而非已部署** → 不收。
+  留档事实（裁定后可用）：`Anax will deploy a minimum of three 2-megawatt immersion-cooled Modular Data Centers (MDCs)
+  supplied by GRC at natural gas pipeline sites in the United States and Canada during 2027 and 2028.`；
+  形式为 `Strategic Collaboration Agreement`；每套与 Anax 涡轮膨胀机 ATE-500 同址；浸没槽捕获的服务器热量经换热器送入气流、
+  替代管道加热炉燃料。引语归 Jeff Burke（EVP Sales & Marketing at GRC）与 Michael Longo（CEO of Anax Power）。
+  ❌ **严禁采用的推算值**：**「合计 6 MW」或任何合计容量** —— **原文完全未写任何合计/总容量数字**，
+  且 `a minimum of three` 本身是下限，乘法推算双重不成立。
+  ⚠️ 厂商口径、不得当事实：`immersion is the best way to harness it`、`no water consumed for cooling`、
+  GRC About 段 `achieve higher compute performance than alternative cooling systems`、`deployed in 24 countries`。
+  URL：https://www.prnewswire.com/news-releases/anax-power-and-grc-pair-turboexpander-power-with-immersion-cooling-to-deploy-clean-sovereign-ai-data-centers-on-natural-gas-pipelines-302968801.html
+
+- ⚪ **Neuralwatt 700 万美元种子轮（含与 ZutaCore 的联合测试）**（PRN 一手稿，dateline `SEATTLE, Dec. 15, 2026`，
+  `datePublished 2026-12-15T12:00:00Z` → 07:00 ET，正文 5,352 字符已读完，`SOURCE Neuralwatt`）：
+  **在窗内、确为一手，但主体是服务器功耗优化软件，ZutaCore 仅为测试平台；三个性能数字的基线全部未在原文写明** → 不收。
+  ❌ **以下数字在取得基线前不得采用**：
+  - **18%–19%**（原文 `cut server power draw by an additional 18% to 19%` —— 降的是 **server power draw**、不是冷却功耗；
+    **「额外」相对什么原文未定义**，未写是相对风冷服务器、相对未启用软件的同一台 HyperCool 服务器、还是相对某功率上限策略）
+  - **每 8 GPU 系统约 6.3 kW**（原文 `an estimated 6.3 kilowatts of facility power saved` —— **明写 estimated、为估算非实测**，
+    且是 **facility power**，与上一条的 server power draw 是两个口径，换算系数未披露）
+  - **23.3%**（原文 `reduced server-fleet power by 23.3%` —— **试点方是某美国大型公用事业公司 + Mercury Computing，与 ZutaCore 无关**，
+    不可并列为同一组测试；降前绝对功耗、对比期、机队规模均未写）
+  ⚠️ 测试规模与方法全文零披露（服务器台数、GPU 型号、工况、持续时长、`no measurable loss` 的测量方式）；
+  **ZutaCore 侧无任何确认**（未出引语、无 ZutaCore 一手稿），「ZutaCore 为无水两相直触液冷领先者」是 **Neuralwatt 的措辞**。
+  留档可用事实：种子轮 **700 万美元**、Blue Bear Capital 领投、**累计融资 925 万美元**；Neuralwatt Optimize 每 **100 毫秒**调控 GPU 功率。
+  ❌ **稿内第三方二手转述不得引用**：DOE「2028 年美国数据中心用电占全国 6.7%–12%」；IEA「数据中心仅运行在约一半装机功率」。
+  URL：https://www.prnewswire.com/news-releases/neuralwatt-secures-7m-seed-round-to-take-on-ais-power-crisis-by-unlocking-capacity-in-existing-data-centers-302967098.html
+
+- ⚪ **Madison Air 完成收购 ebm-papst Group**（PRN 一手稿，dateline `CHICAGO and MULFINGEN, Germany, Dec. 18, 2026`，
+  `datePublished 2026-12-18T11:24:00Z` → 06:24 ET，正文 12,665 字符已读完）：
+  **标的为风机 / 电机 / 通风（气流侧），与冷板、CDU、液冷无任何交集** → 不收。
+  关键词全文搜索：`liquid cool*` **0 命中**；`cold plate`/`coldplate` **0**；`two-phase`/`immersion`/`direct-to-chip`/`chiller` **0**；
+  `data cent*` **仅 2 命中且均在 About 样板段**（① Madison Air 品牌罗列中的 `Nortek Data Center Cooling` 一词；
+  ② ebm-papst 应用领域罗列 `including data centers, building and heating technology, ...`）。
+  标的业务原文定性：`a leading provider of innovative ventilation solutions for air, refrigeration and climate technology`。
+  留档数字（不建议采用）：`more than 1,200 patents`、`installed base of more than 250 million fans`、
+  `approximately $160 million in annual run-rate synergies by year three`（**公司前瞻预期，受稿中前瞻声明免责条款约束**）、
+  `nearly doubling Madison Air's addressable market`（无绝对值）。对价未披露。
+  引语归 Jill Wyant（President and CEO of Madison Air）与 Dr. Klaus Geißdörfer（CEO of ebm-papst）。
+  URL：https://www.prnewswire.com/news-releases/madison-air-and-ebm-papst-begin-new-chapter-following-acquisition-302971684.html
+
+- ⚪ **Supermicro DCBBS 主动服务 + SuperCloud 软件套件**（PRN 一手稿 2026-12-10 23:08 ET，更正重发版）：
+  服务、软件与产品罗列稿，**无任何 CDU 容量、流量、温度数字，无供货时间** → 不收（上期亦未收）。
+  留档：`99.9%` 正常运行时间保证**带星号、条款稿中未给**，且绑定 Mission Critical Managed Services；
+  BESS 称可使 GPU 容量超出供电配置 **20–30%**（厂商口径）。
+
+### 二、学术侧：覆盖面否决（数据本身无问题，纯属选题越界）
+
+- ❌ **`10.3390/electronics15245892`** 汽车智能功率开关的散热器几何与 TIM 电热优化（*Electronics* 15(24) 5892，MDPI，
+  Crossref created **2026-12-15**，gold OA，已同行评审）：**三条覆盖面一条不沾** —— 摘要中
+  `liquid` / `cold plate` / `coolant` / `air` / `convect` / `fan` / `immersion` **全部零命中**，
+  **连散热介质都未交代**，只谈 heat-sink fin geometry、heat-sink material、TIM conductivity，
+  属**翅片式散热器 + TIM 的电热参数优化**（汽车 busbar MOSFET 模块），既不是冷板、不是制造工艺、也不是前沿散热技术。
+  留档数字（数据质量本身没问题，裁定后可用）：仿真对照 **2–18 A** 下实测封装表面温度；
+  **作者自述该验证不构成结温的直接实验验证**（原文 `does not constitute direct experimental validation of the modeled
+  junction temperature`）；翅片数 2→5 稳态结温降 **3.56 °C**，7 翅相对 5 翅仅再降 **0.19 °C（0.38%）**，
+  90% 热响应时间约 **1183→1360 s（+14.9%）**，材料体积 **+21.1%**；翅长 12→20 mm 再降 **3.61 °C（约 7.25%）**；
+  铝换铜仅降 **0.30 °C**；TIM 热导率 **3→8 W/(m·K)** 结温降 **6.57 °C**。
+  作者 7 人均为 `Instituto de Ingeniería y Tecnología, Universidad Autónoma de Ciudad Juárez`，
+  通讯为 David Luviano-Cruz 与 Jose Omar Davalos Ramirez 两位；⚠️ 第 6 作者采 Crossref 的 **Francesco Garcia-Luna**。
+
+- ❌ **`arXiv:2612.24937`** 风冷散热器的拓扑优化（2026-12-15 提交，预印本未同行评审）：
+  **摘要全文没有 electronics / chip / cold plate 字样，是通用风冷散热器** → 覆盖面否决。
+  留档数字（裁定后可用）：6 种 TO 设计与 8 个同体积分数基准散热器对比，8 个散热器以 AlSi12 熔模铸造并在风洞测试；
+  **实测与仿真热阻平均偏差 6.8%**；无长度尺度约束时 TO 设计被基准击败，有约束时落在热阻-压降 Pareto 前沿；
+  三维设计相对无约束设计**压降降 39%、热阻几乎不变、用材少 26%**。作者 Serouj Djabraian / Fabian Teichmann /
+  Sebastian Müller，**单位待确认**（arXiv 元数据无 affiliation）。
+
+- ❌ **`10.1016/j.mejo.2026.107669`** 歧管微通道热沉热流性能的数据驱动机器学习预测（*Microelectronics Journal*，
+  created 2026-12-18）：**标题无 chip / electronics 字面、摘要零获取** → 本期按「不以期刊名推定覆盖面」否决
+  （该通则即 open-items 第 3(c) 条，待维护者裁定）。作者 Hang Zhang（郑州大学机械与动力工程学院）/
+  Luqiang Li（Hanyang University）/ Ming Guo（通讯，郑州大学）。
+  📎 与 `10.1016/j.ijthermalsci.2026.111618`（同期、Ming Guo 与 Luqiang Li 重合）**疑为同一团队**，后者同样摘要零获取、本期亦未收。
+
+- ❌ **`10.1109/jestpe.2026.3765132`** SiC MOSFET 短路动态的三维电热分层 PINN 建模（IEEE JESTPE，created 2026-12-18）：
+  **器件级电热耦合、非冷板对流**，摘要零获取 → 不收。⚠️ 作者姓名两源冲突：`Yunheng Hu`（Crossref）vs `Yalei Hu`（OpenAlex）。
+
+- ❌ **`10.1088/1742-6596/3364/1/012018`** 井下高温多芯片模块的全局-局部有限元热优化（与本期两篇冷板工艺论文同卷，
+  created 2026-12-14）：**属电子封装、无冷板 / 液冷** → 不收。留档数字：热阻 **4.74 → 3.67 K/W（−22.57%）**，
+  总芯片功率 **4.85 W**。单位为华中科技大学与中海油服。
+
+- ❌ **`10.21872/annual2026_17161` 的两个性能数字（基准含糊，仅可原句照引）**：
+  「降温 >10%、降流阻 25%」原文只写 `compared to traditional designs`，**摘要未定义「传统设计」是什么几何**。
+  本期正文已按原句引述并标明基准含糊，**不得据此作任何比较、增幅或排序叙述**。
+
+- ❌ **`10.1016/j.rineng.2026.114798` 的「462% 换热强化」（基准与被强化量双缺）**：
+  原文仅一句 `A maximum of 462% heat transfer enhancement is obtained for the optimum electrode arrangement
+  at V 0 = 20 kV and Re = 800.` —— **既未给基准工况，也未写被强化的是哪个物理量**（Nu？h？总换热量？）。
+  上下文的 `With the imposed electric field, the velocity field is comparatively intensified...` 可暗示基准是无电场工况，
+  但**摘要没有一句话把 462% 与无电场基线绑定**。本期正文已原句照引并标注双缺，
+  ❌ **严禁写成「相对无电场提升 462%」**，亦不得换算或并列比较。
+
+### 三、窗口外：按 Crossref `created` 判为非本期新增（仅因刚分配印本卷期而 pub_date 落在本期）
+
+- `10.1016/j.applthermaleng.2026.134230`（自适应相变热桥用于芯片温控）：created **2026-05-15**，pub_date 2026-12-18。
+- `10.1016/j.applthermaleng.2026.134381`（热化学盐水合物传热流体用于数据中心冷却的系统级评估）：created **2026-08-04**，pub_date 2026-12-12。
+- `arXiv:2612.06815`（微晶格热沉拓扑转变）：提交 2026-12-04，窗外。
+- ⚠️ **对照提醒**：`134264`、`134462`、`143545`、`117827` 四条的 **OpenAlex `created_date` 同样早于本期**
+  （分别为 06-27 / 08-27 / 08-03 / 04-25），但其 **Crossref `created` 均在本期窗内**（12-17 / 12-14 / 12-18 / 12-15）
+  —— 按 rules 第 4 条**判窗只认 Crossref `created`**，故这四条**在窗内**，其中 117827 已作本期论文卡。
+  **不得把 OpenAlex 的 `created_date` 用于判窗**（本期有 11 条因此被 scout 报错，详见 `open-items.md` 第 18 期第 12 条）。
+
+### 四、厂商稿内第三方二手转述（rules 第 4 条，一律不引用）
+
+- **CoolIT 2026-12-17 稿内**：① CBRE《2026 Scoring Tech Talent》「卡尔加里连续三年为北美增速最快的科技人才市场、
+  2022 年以来新增近 **29,000** 名科技从业者」；② 「2026 年 *Data Center Magazine* 评 CoolIT 为 **#1** 直触芯片冷却公司、
+  全球冷却公司前三」。两项均为厂商稿内转述、未追到一手，**不引**。
+- **CoolIT 2026-12-17 稿内的厂商宣称（基准未披露，本期只记其存在、不作性能数据引用）**：
+  `cutting cooling energy use by up to 72% with minimal water use` —— **未写相对何种冷却方式、未给工况与机架功率、无第三方验证。**
+  同稿 About 段 `CoolIT systems are used in seven of the top 10 supercomputers` 为公司自述样板。
+- **Samsung / Modexus 12-08 稿相关**：Reuters「约 **30 倍** FY2027 EBITDA」—— 本稿零支撑、属媒体二手估算，**不引**。
+- **LG / IDC 12-15 稿内的 LG 产品推广段**：`LG offers a "Chip-to-Chiller" total solution that covers both air and liquid
+  cooling, from high-efficiency chillers to CDUs and direct-to-chip cooling` —— **厂商宣称的既有能力，无任何规格或性能数字**，
+  本期正文未引。
+
+### 五、分析师稿：本期未新增可用条目
+
+- **MarketsandMarkets 2026-12-16 水处理设备市场稿**（980.5 亿美元，2031）：只在细分里提到 CDU，**不是冷却市场稿** → 不收。
+- Dell'Oro 液冷 2030 年约 300 亿美元稿（2026-12-08）与 Fortune Business Insights 544 亿美元（2034）稿（2026-12-02）
+  **均已在 `reported-index.md` 的已引 URL 中**，本期不重复。
+- TrendForce、Omdia 本期检索未发现 12 月新稿；**TrendForce 2026-08-17 渗透率稿属第 15 期已排除项，Omdia 旧稿同样不得采用。**
+- ⚠️ **铁律重申**：第 1 期整组排除的 Dell'Oro 数字（2025 年近 30 亿美元 / 2029 年约 70 亿美元 / 冷板占约 47%）
+  **整组永久不采用**，本期成稿未引用、未作对照、未作增幅叙述。
