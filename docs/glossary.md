@@ -142,3 +142,11 @@
 | IDETC-CIE | International Design Engineering Technical Conferences and Computers and Information in Engineering Conference | ASME 设计工程技术会议（第 17 期）|
 | IMECE | International Mechanical Engineering Congress and Exposition | ASME 国际机械工程大会（第 17 期）|
 
+| FNO | Fourier Neural Operator | 傅里叶神经算子：在频域学习算子映射，用于建模进出口间的全局水力耦合（第 18 期）|
+| SDF | Signed Distance Function | 符号距离函数：以到壁面的带符号距离编码自由形态几何边界（第 18 期）|
+| MAPE | Mean Absolute Percentage Error | 平均绝对百分比误差（第 18 期）|
+| FOM | Figure of Merit | 综合评价因子：权衡换热收益与泵功代价的无量纲比值（第 18 期）|
+| OHP | Oscillating Heat Pipe | 振荡热管（第 18 期，ThermAvant 主营产品）|
+| VC | Vapor Chamber | 均热板（第 18 期）|
+| PBF-LB/M | Laser-Based Powder Bed Fusion of Metals | 金属激光粉末床熔融的 ISO/ASTM 规范写法，等同 LPBF（第 18 期）|
+| MDC | Modular Data Center | 模块化数据中心（第 18 期，候选未收）|
