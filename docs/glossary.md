@@ -150,3 +150,13 @@
 | VC | Vapor Chamber | 均热板（第 18 期）|
 | PBF-LB/M | Laser-Based Powder Bed Fusion of Metals | 金属激光粉末床熔融的 ISO/ASTM 规范写法，等同 LPBF（第 18 期）|
 | MDC | Modular Data Center | 模块化数据中心（第 18 期，候选未收）|
+| SSCB | Solid-State Circuit Breaker | 固态断路器（第 19 期，SiC MOSFET 直接接触两相冷却）|
+| SPIC | Single-Phase Immersion Cooling | 单相浸没冷却（第 19 期）|
+| TSP | Temperature-Sensitive Paint | 温敏漆：涂覆于加热面、以发光强度随温度变化实现壁面测温（第 19 期）|
+| SAT | Sodium Acetate Trihydrate | 三水合醋酸钠，盐水合物相变材料芯材（第 19 期）|
+| CFM | Cubic Feet per Minute | 立方英尺每分钟，风量单位（第 19 期，5.5D 封装风冷算例）|
+| TME-FOM | Thermal–Mechanical–Economic Figure of Merit | 热-力-经济品质因数（第 19 期）|
+| DIA | Compressed Diagonal (storage format) | 压缩对角稀疏矩阵存储格式（第 19 期，CUTh-Solver）|
+| SpMV | Sparse Matrix–Vector multiplication | 稀疏矩阵-向量乘（第 19 期）|
+| ARD | Automatic Relevance Determination | 自动相关性判定，高斯过程核的各维长度尺度独立学习（第 19 期）|
+| FSU-FNO | 全称待确认 | ThermArena 所对标的最强单模型基线，属傅里叶神经算子（FNO）一族；原文仅以该简称出现，未展开全称（第 19 期）|

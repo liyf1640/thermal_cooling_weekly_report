@@ -1508,3 +1508,158 @@
    - `10.1016/j.applthermaleng.2026.134264`：第 4 作者 Crossref 为 **Xiaojuan Yang**，OpenAlex 归一成 `X Y Yang` → 采 Crossref。
    - `10.1016/j.energy.2026.143545`：第一作者 Crossref 为 **Zeng Deng**，OpenAlex 显示中文「邓增」 → 采 Crossref。
    - `10.1109/jestpe.2026.3765132`（本期未收）：作者 `Yunheng Hu`（Crossref）与 `Yalei Hu`（OpenAlex）**两源姓名冲突**，记此备查。
+
+---
+
+## 第 19 期（2026-12-26）
+
+**第 18 期挂账回应（逐条）**：
+
+1. 🟢 **三条 Elsevier in-press 条目（`applthermaleng.2026.134264` / `134462` / `energy.2026.143545`）**
+   → 第 18 期写明「下期若 ScienceDirect 仍不可达即同样结案」。**本期实测 `www.sciencedirect.com` 仍 403**
+   → **按既定止损规则结案、移出挂账**（作者与单位原串已在第 18 期记档，只留本文件与 `excluded-numbers.md` 备查）。
+2. **第 16 / 18 期已刊条目中的「待确认」项（取到即补记）** → **本期仍未重试，既定动作不变。**
+   既定动作为「仅在相应出版商域恢复可达时重试」。本期四名核验员实测 `www.sciencedirect.com`、`ieeexplore.ieee.org`、
+   `www.mdpi.com`、`iopscience.iop.org`、`www.nature.com`、`onlinelibrary.wiley.com`、`asmedigitalcollection.asme.org`、
+   `www.tandfonline.com`、`www.researchsquare.com`、`www.ebi.ac.uk`、`api.semanticscholar.org` **全部仍不可达（403）**；
+   本期另新增实测不可达域 **`pubs.acs.org`**（ACS 全文）。即本环境仍**没有任何第三方二次索引可用于交叉验证**。
+   📎 **本期的一处好转**：Crossref 对本期四条（`rs-11985174`、`nme.70520`、`jtse.70042`、`acs.iecr.6c02671`）
+   **交存了出版商原文摘要**，证据强度高于只能从 OpenAlex 重建的那批。
+3. 🔴 **三条覆盖面通则 → 维护者仍未裁定，本期第 5 次重提（(a) 项为第 7 次）。**
+   - **(a)「液冷微通道热沉（MCHS）」这一器件类别本身是否即构成「电子散热」**（第 13 期首提，本期第 7 次重提）。
+     **本期撞上的是最干净的一例**：`10.1002/nme.70520`（大连理工大学，几何不确定性下 MCHS 流道鲁棒拓扑优化，created 12-26）
+     —— **摘要是从 Crossref 交存原文取到的、完整可读**，不存在「摘要零获取」这一干扰项；
+     字面计数 `chip` 0、`electron*` 0、`cold plate` 0、`CPU` 0、`device` 0、`semiconductor` 0、`thermal management` 0，
+     器件归属只落在 "microchannel heat sinks (MCHSs)" 与 "average substrate temperature" 两处。
+     **本期从严不收**（且该文摘要零个量化数字，即便收也只够线索）。**请维护者就此例给个明确裁定**，
+     此后同类条目即可据此机械执行。
+   - **(b) 半导体「工艺设备」侧的冷却是否在覆盖面内**（第 14 期首提，本期第 5 次重提）。本期无新同类条目。
+   - **(c)「以作者单位 / 会议场合 / 期刊名推定覆盖面」不可取**（第 15 期首提，本期第 4 次重提）。
+     本期无新案（scout 已按既定口径执行，未凭期刊名收录）。
+4. 🔴 **`scripts/fetch_source.py` 改进建议 → 第 8 次重提。**
+   本期四名核验员中只有批次 3 把该脚本用于 arXiv 取数，**全部期刊条目仍绕开该脚本**，原因与前六期相同：
+   `from_doi()` 只打印 `published`，**不输出 `created`、`author[].sequence`、OpenAlex `is_corresponding`、
+   `raw_affiliation_strings`，且完全不查 OpenAlex**。
+   📎 **本期的正面变化**：由于在五路 scout 与四批核验的 prompt 里**显式写明「判窗只认 Crossref `created`、
+   不认 OpenAlex `created_date`」**（针对第 18 期那 11 条日期报错的根因），**本期零起日期报错** ——
+   15 条候选的 created 由核验员逐条回 Crossref 单篇端点复核，与 scout 所报全部一致。
+   即该缺口可用 prompt 约束绕过，但**每期都要重写一遍提示**，成本仍在。
+   **建议（原样重提）**：并入 `created`、`author[].sequence`、`is_corresponding`、`affiliation[].place` 输出，
+   并增加 OpenAlex 单篇端点回退（含摘要还原与 `raw_affiliation_strings`）。
+   ⚠️ **agent 不自行改仓库脚本**（手册未授权、属维护者决定）。
+5. 🔴 **网络白名单 → 第 6 次重提。本期瓶颈未变，并新增两处实测。**
+   🟢 可达（本期实测）：`api.crossref.org`、`api.openalex.org`、`export.arxiv.org`、`www.prnewswire.com`。
+   🔴 不可达（本期实测）：`www.sciencedirect.com`、`ieeexplore.ieee.org`、`www.mdpi.com`、`iopscience.iop.org`、
+   `www.nature.com`、`onlinelibrary.wiley.com`、`asmedigitalcollection.asme.org`、`www.tandfonline.com`、
+   **`pubs.acs.org`（新）**、`www.researchsquare.com`、`www.ebi.ac.uk`、`api.semanticscholar.org`、
+   `www.businesswire.com`、`www.datacenterdynamics.com`、**`www.sec.gov` 与 `data.sec.gov`（新）**、
+   `www.tranetechnologies.com`、`investors.tranetechnologies.com`、`www.baltimoreaircoil.com`、`www.amsted.com`、
+   `www.3dincites.com`、`3dprintingindustry.com`、`www.vertiv.com`。
+   **本期的具体损失**：① 产业侧**整节落空**——窗口内唯一的重要交易（Trane × BAC）因 `www.sec.gov` 与
+   `www.businesswire.com` 双双不可达而无法取得任何一手文本，整条否决（见 `excluded-numbers.md` 第 19 期第一节）；
+   ② `www.sciencedirect.com` 仍挡掉约 13 条 Elsevier 条目的摘要，其中
+   `10.1016/j.ijthermalsci.2026.111622`（IIT Madras × ISRO，并联微通道热沉：实验 + CFD + 代理设计）
+   **标题层面就是本刊主线**；③ CUTh-Solver 的加速倍数、TSP 的「87%」基准、IECR 的「空白对照」定义三项
+   因 `ieeexplore.ieee.org` / `www.sciencedirect.com` / `pubs.acs.org` 不可达而无法补齐。
+   ⚠️ **agent 未自行提议改环境网络设置**：定时跑无人值守、批准卡无人应答，且该改动影响此后全部会话，属维护者决定。
+6. 🟢 **「WebFetch 取不到正文」≠「站点不可达」的复试法（第 18 期第 8 条）→ 本期已写入 scout 与核验员的标准动作，并查明其适用边界。**
+   本期 prompt 里明确要求「WebFetch 返回验证页时必须用默认 UA 的 `curl -sL` 复试一次」。
+   **结论**：该法对**反爬验证页**有效（第 18 期 coolitsystems.com 即此类），但对**代理策略拒绝**无效 ——
+   本期 `www.sec.gov` 与 `www.businesswire.com` 的 curl 与 WebFetch **两路均为 connect_rejected / ENOTFOUND**，
+   并非挑战页。**建议把判据写细**：先看是否出现 `[agent-proxy] … connect_rejected` 行，有则属策略拒绝、不必复试。
+7. **wip 存档分支累积未清理** → 🔴 **第 6 次重提，远端现存 7 条。**
+   `wip/briefing-2026-11-07`、`-11-14`、`-11-21`、`-11-28`、`-12-05`、`-12-12`、`-12-19`（对应 PR 均已合并），
+   另有已合并的 `briefing/*` 分支 6 条与侧分支 `notes/wip-branch-deletion-blocked`、`notes/2026-12-12-branch-cleanup`
+   （后两者对应 PR #16、#18 仍为 open，**均非 `briefing/*`，不触发跳期闸门**）。
+   **根因已查明（第 18 期）**：本环境无法删除远端分支 —— `gh api -X DELETE` 返回 HTTP 403
+   「Write access to this GitHub API path is not permitted through this proxy」；`git push origin --delete` 报
+   `fatal: the remote end hung up unexpectedly` 后 `Everything up-to-date`，分支仍在。
+   **本期动作**：本期的 `wip/briefing-2026-12-26` 在 PR 开成功后**尝试删除一次**，结果如实记录于本期 PR 的「流程备注」，
+   **失败即不重试**；历史 7 条不自行删除。
+   **请维护者**：① 手动清理上述分支；② 考虑把 SKILL.md 第 5 步的删除动作改为「尝试一次，失败即如实记录、不重试」
+   —— 本期是第 6 次重提同一条。
+   ⚠️ 对续跑判据无影响：本期开工时 7 条历史 wip 分支日期均不晚于 LAST（2026-12-19），未误触发续跑。
+8. **InterPACK 2026 会后论文 DOI 复查（`ipack2026-*`）** → **第 8 次零命中。**
+   本期 `10.1115` 前缀在 created 2026-12-19~12-26 区间内**返回 0 条记录**（连 `ipc2026-*` 也没有），
+   DOI 含 `ipack2026` 的为 0 条；OpenAlex 同样零命中。会期（2026-10-26~10-29）已过去两个月。
+   第 15、17、18 期三度建议「改为每两期查一次」，维护者未裁定，**本期第 4 次建议**。
+9. 🟢 **scout 的 `created` 日期系统性报错（第 18 期第 12 条）→ 本期零复发，见上第 4 条。** 移出挂账。
+10. 🟢 **Cooler Master × Aleria** → 第 18 期已结案，本期不再处理。
+11. **第 18 期新挂账第 3 条「两处基准缺失待全文确认」** → `10.1016/j.rineng.2026.114798`（EHD「最大 462% 换热强化」
+    未写基准工况与被强化的物理量）与 `10.21872/annual2026_17161`（「传统设计」未定义）→
+    **ScienceDirect 仍 403、IISE 稿源仍不可达，本期无进展，继续挂账。**
+12. **CoolIT「冷却能耗最多降 72%」的基准与工况**（2026-12-17 官网稿）→ **本期无带基准的一手表述，继续挂账。**
+13. **南京电子技术研究所两篇 JPCS 3364 卷会议论文的会议名称** → `iopscience.iop.org` 仍 403、Crossref `event` 仍为 None
+    → **本期无进展，继续挂账**；站上维持「*J. Phys.: Conf. Ser.* 第 3364 卷会议论文」的写法，不编会议名。
+14. **LITEON × DCX 交割** → **仍无法确认。** PRN 仍只有 2026-09-03 与 2026-10-14 两稿；台交所 MOPS、LITEON 投资者关系页、
+    波兰 UOKiK 三个权威渠道本期仍不可达。继续跟踪。
+15. **CoolIT 新一代 CDU 规格** → **仍未揭晓。** 官网新闻列表第 1 页最新仍是 12-17 扩招稿，`wp-json` 亦无 12-18 之后的新帖。
+    📎 **第 18 期第 8 条点名的 12-02 博文本期已用 `curl -sL` 取到正文**（窗口外，仅用于销账）：
+    `https://www.coolitsystems.com/resources/news/end-to-end-cooling-solutions-for-ai-data-centers/`
+    原文写明：CHx 3000 为 **3 MW**、**3 °C** approach temperature difference；3D TRASAR 监测指标点名 pH、电导率、浊度、
+    乙二醇浓度（及系统运行工况）；Alfa Laval 为下一代 CHx 3000 提供「heat exchanger and flow components expertise」。
+    **对 `excluded-numbers.md` 既有记载的影响**：原记「仅 DCD 转述」的三项中，**Alfa Laval 合作已有一手支撑**；
+    「七项参数」只坐实上述四项指标、**未见「七项」这一说法**；「Q1 2027 发货」**在该页未获确认**。
+    ⚠️ 以上均为**窗口外**内容，**本期正文未引用任何一项**，仅在此记档；若维护者认为应补记，可在后续期次的「更正」节处理。
+16. **Koç Holding × Güntner Group 交割**（第 17 期记「2026-12-07 签约、预计 2027 年上半年完成」）→ 本期无后续公告，继续跟踪。
+17. **姓名 / 单位差异记档（第 18 期第 9 条）** → 属档案，本期无动作。
+
+**本期新挂账**：
+
+1. 🔴 **`10.1002/nme.70520` 的覆盖面裁定** —— 见上第 3(a) 条。事实已全部核实、摘要可读且字面无任何器件归属词，
+   是本刊至今最干净的一个判例，**请维护者据此一次性裁定 MCHS 器件类别的归属**。
+2. **本期已刊条目中的「待确认」项（取到即补记，仅在对应出版商域恢复可达时重试）**：
+   - `10.1016/j.icheatmasstransfer.2026.113458`（翼型针肋）：折中设计 **+4.17% / −7.18%** 的对照基准摘要未重申
+     （按段落上下文应为同一直肋基线）。
+   - `10.21203/rs.3.rs-11985174/v1`（微通道冷板 ML）：关联式与代理模型**平均误差的比对基准**摘要未明示
+     （按文意为其 CFD 数据集）；三条设计准则适用的流量 / 热流 / 通道宽度区间未知。
+   - `10.1109/tpel.2026.3767905`（SiC SSCB）：**通讯作者**（两源均无标注）；**0.069 s 对应的对照冷却方案**；
+     **氟化液牌号**；结温与热流绝对值。
+   - `10.1109/tcpmt.2026.3765930`（分段 TSV 微针肋）：**通讯作者**；100× / 12.5× 所对标的「常规做法」未界定。
+   - `10.1016/j.csite.2026.108835`（锥形凸起 + TIM）：摘要 "fabricated" 措辞歧义，**是否另有自做加工 / 实验**未能排除。
+   - `10.1080/15435075.2026.2780876`（浸没服务器）：「低约 27 °C」的**风冷基线是本文自算还是引文**；
+     **是否存在实验验证**（摘要未提）。
+   - `10.1002/jtse.70042`（5.5D 封装）：**>250 °C 算例的散热构型**；**「最高温度降 38%」的对照基准**；
+     「∼2.4 more times」的倍数口径。
+   - `10.1016/j.ijheatmasstransfer.2026.129942`（TSP 热成像）：**局部热流 +87% 的比较基准**。
+   - `10.1021/acs.iecr.6c02671`（相变微胶囊）：**「空白对照样品」的具体组成**；**「芯片」是真实芯片还是模拟热源**；
+     芯片试验的功率 / 封装 / 界面条件；**相变温度区间**（SAT 约 58 °C 熔点与 70 °C 判据的关系摘要未交代）。
+   - `arXiv:2612.34105`（ThermArena）：两位首位作者 **`*` 上标的释义**（全文含页脚与致谢均无 "equal contribution"）；
+     **通讯作者**（PDF 未见符号或邮箱）。
+   - `10.1109/tcad.2026.3766289`（CUTh-Solver）：**加速倍数**（摘要只有定性 "significant speedups"）；
+     网格规模 / 测例 / 硬件平台；**Darong Huang 是否双聘**（Crossref 只给 EPFL，OpenAlex 原串另多一条香港大学）。
+   - `10.1109/ciycee72717.2026.11829450`（Shower Power 分区优化）：**全部量化结果**；**是否有物理实验**；
+     优化算法与目标函数；基线 Shower Power 结构的几何。
+   - `10.1109/pset70807.2026.11834048`（IGBT 降阶）：**降阶后的阶数与加速比**；模块型号、芯片数、功率循环工况参数。
+3. **Trane Technologies × Baltimore Aircoil（BAC）—— 待交割交易挂账。**
+   本期整条否决（无一手来源，七项数字已入 `excluded-numbers.md`）。若 `www.sec.gov` / `www.businesswire.com` /
+   `www.tranetechnologies.com` 任一恢复可达，**按一手稿重核一次**；交割预期在 2027 年 Q2 末，窗口尚长。
+   ⚠️ **重核时的硬约束**：BAC 的核心是排热端设备，**不得写成「液冷并购」或「冷板并购」**；
+   「2031 年约 70 亿美元可及市场」属公司自估的市场规模，按 rules 第 8 条只能进「前瞻分析」节。
+4. **摘要零获取、题名贴主线的 Elsevier in-press 条目（本期新批，挂账一期；下期若 ScienceDirect 仍不可达即同样结案）**：
+   - `10.1016/j.ijthermalsci.2026.111622`（**IIT Madras 机械系 × ISRO U R Rao Satellite Centre；并联微通道热沉：
+     实验 + CFD + 代理设计**，created 2026-12-24，*IJTS*）—— ⚠️ **本期标题最贴主线的未收条目**，
+     两名 scout 独立标为「强相关」。作者 Md Motiur Rahaman / Harikrishnan K. / Nishan N.S. / A.R. Anand /
+     Sarit K. Das / Arvind Pattamatta。
+   - `10.1016/j.icheatmasstransfer.2026.113476`（**四川大学水利国重 + 武汉第二船舶设计研究所；超薄歧管微针肋通道热沉的
+     过冷流动沸腾与层间间隙效应**，created 2026-12-24，*ICHMT*）。作者 Jihanlin Tan / Luyao Liu / Shengzhi Yu /
+     Hongtao Liu / Jing Luo / Jiguo Tang。
+   - `10.1016/j.applthermaleng.2026.134523`（**西安交通大学；芯片模组热设计：从单芯片热阻控制到多芯片布局优化**，
+     created 2026-12-21，*ATE* 卷 316）。作者 Rui-Qi Zhang / Ben-Hao Yin / Da Shi / Jia-Hao Zhu / Shen Du。
+   - `10.1016/j.ijthermalsci.2026.111637`（**分级穿孔丝网吸液芯的铝-水均热板，面向高热流电子**，created 2026-12-26，
+     *IJTS* 卷 235）。作者 Zhiwen Zhou / Yong Tang / Runxing Cai / Shiwei Zhang / Jianguo Lei / Heng Tang，**单位待确认**。
+   - `10.1016/j.applthermaleng.2026.134397`（**UC Irvine；InstaEvent：以事件相机映射流动沸腾不稳定性与压降**，
+     created 2026-12-21，*ATE*）。作者 Sanghyeon Chang / Yoonjin Won。
+   - `10.1016/j.tca.2026.180595`（**Venturi 微通道肋几何的多目标优化，Al₂O₃ 纳米流体冷却高热流电子**，
+     created 2026-12-25，*Thermochimica Acta*）。作者 Yi Jin / ping liu / Yusheng Qiu，**单位待确认**。
+5. **边界条目记档（created = 2026-12-19，即上期期号当日，不在「上期之后」的窗口内，本期未收）**：
+   - `10.1016/j.applthermaleng.2026.134479`（东南大学等，正弦波矩形蜂窝状复合微通道热沉，用于电子元件热管理，*ATE* 卷 316）
+     —— 题名贴主线但摘要零获取。
+   - `10.1016/j.energy.2026.143564`（东南大学 Ci Ao / Bo Xu / Zhenqian Chen，CNN–LSTM–Transformer 预测带级联相变材料的
+     3D-IC 微通道热沉传热，*Energy* 卷 370）—— 摘要零获取。
+   **请维护者裁定**：按 rules 第 5 条，「上期日期当天」created 的条目算窗内还是窗外？本期从严按**窗外**处理、未收；
+   若维护者认为应按第 5 条后半段「前期漏收的高价值条目直接收入」办理，下期可据此补收（届时仍受摘要零获取的限制）。
+6. **本期产业侧整节落空的记档**：窗口为圣诞周，PRN 站内 "liquid cooling" 与 "cold plate" 两次检索在 12-20~12-26 内
+   仅 3 条命中且均不相关；CoolIT 官网、NVIDIA 博客 RSS 窗口内无新条目。
+   相关的液冷稿（Anax Power × GRC 浸没 12-16、QuettaFlow 12-15、Giga Computing 12-17、Daikin CDU 12-16、
+   Colovore 投资 12-17、ZutaCore C 轮 12-09）**全部落在窗口外**，且多为浸没而非冷板 → **本期不收，亦不追认**。
