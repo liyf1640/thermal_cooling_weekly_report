@@ -1,0 +1,272 @@
+### 候选 1 · 分段 TSV 嵌入微针肋的 3D 芯片层间冷却
+- 类型: 论文（同行评审）
+- 标题原文: Toward Ultra-High-Density Interconnects in 3D Interlayer Chip Cooling Using Segmented TSV-Embedded Micropin-Fins
+- 作者/单位: Geyu Yan; Muhannad S. Bakir ｜ Georgia Institute of Technology, Atlanta, GA, USA
+- 日期: 2026-12-21（Crossref created）；published-online: Crossref 未提供
+- 刊名/卷期: IEEE Transactions on Components, Packaging and Manufacturing Technology；卷 无 / 期 无；published-print 2026
+- 关键数字: TSV 密度潜在提升至多 100×、氧化层电容降低 12.5×（基准：conventional approaches，为潜力值而非实测）；两层分段微针肋原型确认结构与流道连续性。摘要无热性能数字
+- 与冷板相关性: 强 —— 层间微流控芯片冷却，含两层原型实验表征
+- 去重: 新增
+- 来源: https://doi.org/10.1109/tcpmt.2026.3765930
+- 核验状态: Crossref 单篇端点核日期；摘要来自 OpenAlex 单篇端点（出版商页未读，需按此口径引用）
+
+### 候选 2 · 翼型针肋液冷热沉多目标优化
+- 类型: 论文（同行评审）
+- 标题原文: Multi-objective optimisation of airfoil pin-fin heat sinks for compact electronics cooling
+- 作者/单位: Karan Kumar; Mahmoud Eltaweel; Hamza Babar ｜ School of Physics, Engineering and Computer Science, University of Hertfordshire, Hatfield AL10 9AB, UK
+- 日期: 2026-12-23（Crossref created）；published-online: Crossref 未提供
+- 刊名/卷期: International Communications in Heat and Mass Transfer；卷 184 / 期 无；published-print 2027-02
+- 关键数字: 18 组 DOE + RSM/ANOVA。相对直肋基线：热最优 Nu +17.06%、压降 +51.58%；水力最优压降 -18.73%、Nu -12.52%；修正后的期望度设计 Nu +4.17%、压降 -7.18%、PEC 1.068
+- 与冷板相关性: 强 —— 面向电子散热的液冷针肋热沉，CFD 经自制直通道热沉实验验证
+- 去重: 新增
+- 来源: https://doi.org/10.1016/j.icheatmasstransfer.2026.113458
+- 核验状态: Crossref 单篇端点核日期；摘要来自 OpenAlex 单篇端点（出版商页未读，需按此口径引用）
+
+### 候选 3 · 锥形凸起阵列+TIM 的芯片-热沉界面（热瓶颈迁移）
+- 类型: 论文（同行评审）
+- 标题原文: Synergistic enhancement of chip–heat sink contact heat transfer by conical protrusion microstructure arrays and thermal interface materials: Thermal bottleneck migration
+- 作者/单位: Qingsong Song; Yinuo Di; Yifei Shi; Hongtao Li; Yunguang Ji ｜ School of Mechanical Engineering, Hebei University of Science and Technology, Shijiazhuang, Hebei, 050018, China
+- 日期: 2026-12-21（Crossref created）；published-online: Crossref 未提供
+- 刊名/卷期: Case Studies in Thermal Engineering；卷 89 / 期 无；published-print 2027-01；期刊 OA
+- 关键数字: COMSOL 6.2 三维稳态热-结构模型；与已发表功率模块测量三点最大相对温升误差 3.25%；21×21 阵列、20 W 下 TIM 导热率 0.5→3.0 W/(m·K) 芯片最高温降 34.72 K，接触区热阻占比 45.6%→11.3%；铜热沉薄 TIM 对比中峰值温度降 1.487 K、等效热阻降 2.134%
+- 与冷板相关性: 强 —— 芯片-热沉 TIM 界面设计（纯仿真）
+- 去重: 新增
+- 来源: https://doi.org/10.1016/j.csite.2026.108835
+- 核验状态: Crossref 单篇端点核日期；摘要来自 OpenAlex 单篇端点（出版商页未读，需按此口径引用）
+
+### 候选 4 · 5.5D 先进封装热管理仿真（含冷板）
+- 类型: 论文（同行评审）
+- 标题原文: Numerical Investigation on Thermal Management of Modern 5.5D Architecture in Electronic Packaging
+- 作者/单位: Siddharth Nagarajan; Kondapalli Venkatasubbaiah ｜ Digital Engineering—Simulation and Testing Becton Dickinson Technology Campus India  Bengaluru India || Department of Mechanical and Aerospace Engineering Indian Institute of Technology Hyderabad  Hyderabad India
+- 日期: 2026-12-24（Crossref created）；published-online: 2026-12-23
+- 刊名/卷期: Journal of Thermal Science and Engineering Applications；卷 无 / 期 无；published-print 无；DOI 前缀为 Wiley，online-first
+- 关键数字: 8 W、5 CFM 风冷下结温超 250 °C（限值约 120 °C）；小热沉可到 4 W/chiplet，大热沉 8 W/chiplet；10 W/chiplet 需至少 15 CFM；冷板使最高温度最多降 38%、板侧导热约 2.4 倍
+- 与冷板相关性: 中至强 —— 摘要明确涉及电子封装与冷板（Icepak 共轭仿真，无实验）
+- 去重: 新增
+- 来源: https://doi.org/10.1002/jtse.70042
+- 核验状态: Crossref 单篇端点核日期；摘要来自 OpenAlex 单篇端点（出版商页未读，需按此口径引用）
+
+### 候选 5 · 单相浸没服务器热管理与响应面优化
+- 类型: 论文（同行评审）
+- 标题原文: Thermal management and response surface optimization of a single-phase immersion-cooled server
+- 作者/单位: Yu-Qing Tang; Tong-Tong Zhou; Hong-Liang Du; Wen-Zhen Fang; Wen-Quan Tao ｜ Xi’an International University, Xi’an, China || Xi’an Jiaotong University, Xi’an, China
+- 日期: 2026-12-24（Crossref created）；published-online: 2026-12-24
+- 刊名/卷期: International Journal of Green Energy；卷 24 / 期 1；published-print 2027-12-31；卷期已挂，印本日期为名义值
+- 关键数字: FC-40、CPU 130 W、进液 20 °C：结温 55.72/55.48 °C，较风冷基线低约 27 °C；等效换热系数 1277–1287 W/(m²·K)；优化后 CPU2 平均温 55.57→50.12 °C，热沉热阻 0.3031→0.2563 K/W
+- 与冷板相关性: 中至强 —— 数据中心浸没液冷，纯仿真
+- 去重: 新增
+- 来源: https://doi.org/10.1080/15435075.2026.2780876
+- 核验状态: Crossref 单篇端点核日期；摘要来自 OpenAlex 单篇端点（出版商页未读，需按此口径引用）
+
+### 候选 6 · 制造几何不确定性下微通道热沉的鲁棒拓扑优化
+- 类型: 论文（同行评审）
+- 标题原文: Robust Topology Optimization of Fluid Channels in Microchannel Heat Sinks Under Geometric Uncertainty
+- 作者/单位: Liangbing Guo; Zhan Kang ｜ State Key Laboratory of Structural Analysis, Optimization and CAE Software for Industrial Equipment Dalian University of Technology  Dalian China
+- 日期: 2026-12-26（Crossref created）；published-online: 2026-12-25
+- 刊名/卷期: International Journal for Numerical Methods in Engineering；卷 127 / 期 24；published-print 2026-12-30；Crossref 已给卷 127 期 24，不属于「尚无印本刊期」
+- 关键数字: 阈值投影随机场 + EOLE + 稀疏网格 PCE + 伴随灵敏度；摘要无量化结果
+- 与冷板相关性: 中至强 —— MCHS 流道拓扑优化方法（题名与摘要均为微通道热沉；摘要未出现 chip/electronics 字面，请维护者按边界判断）
+- 去重: 新增
+- 来源: https://doi.org/10.1002/nme.70520
+- 核验状态: Crossref 单篇端点核日期；摘要来自 OpenAlex 单篇端点（出版商页未读，需按此口径引用）
+
+### 候选 7 · 低过冷三水醋酸钠相变微胶囊用于芯片热缓冲
+- 类型: 论文（同行评审）
+- 标题原文: Ultralow Supercooling Hydrated Salt Phase-Change Microcapsules for Chip Thermal Management
+- 作者/单位: Ke Xu; Cheng Zhu; Ben Li; Tianshuai Wang; Haozhe Wu; Yuxin Shi; Yujie Liu; Zhikai Wang; Xiaofeng Ye; Weijie Liang; Xule Yang; Qiuyu Zhang; Yanhui Chen ｜ Northwestern Polytechnical University, Xi’an, China, 710072 || Ningbo Institute of Northwestern Polytechnical University , 218 Qingyi Road, Ningbo, China, 315103
+- 日期: 2026-12-23（Crossref created）；published-online: 2026-12-23
+- 刊名/卷期: Industrial & Engineering Chemistry Research；卷 无 / 期 无；published-print 无；ACS ASAP
+- 关键数字: DSP 2 wt%：储能密度 220.7 J/g、焓效率 95.5%、过冷 1.7 °C；200 次循环焓保持 >95.6%；芯片 25→70 °C 升温时间延长 462.6%、冷却时长延长 212.7%（基准：空白对照）
+- 与冷板相关性: 中 —— 芯片瞬态热缓冲材料，非冷板
+- 去重: 新增
+- 来源: https://doi.org/10.1021/acs.iecr.6c02671
+- 核验状态: Crossref 单篇端点核日期；摘要来自 OpenAlex 单篇端点（出版商页未读，需按此口径引用）
+
+### 候选 8 · 高速温敏漆热成像观测介电液 Novec 649 相变
+- 类型: 论文（同行评审）
+- 标题原文: High-speed temperature-sensitive paint thermography for phase change studies: Droplet impact and pool boiling of a dielectric fluid
+- 作者/单位: Zhongqi Liu; Yan Yan; Wenxuan Pu; Xiaolong Ma; Dongsheng Wen ｜ Technical University of Munich || Technical University of Munich, Germany || Technische Universität München (TUM)
+- 日期: 2026-12-23（Crossref created）；published-online: Crossref 未提供
+- 刊名/卷期: International Journal of Heat and Mass Transfer；卷 277 / 期 无；published-print 2027-05
+- 关键数字: 4000 Hz，15.5 µm/像素，有效空间分辨率约 45 µm；分辨约 0.5 °C 温度振荡；气泡合并时局部热流升高 87%
+- 与冷板相关性: 中 —— 面向浸没冷却工质的壁面测温方法
+- 去重: 新增
+- 来源: https://doi.org/10.1016/j.ijheatmasstransfer.2026.129942
+- 核验状态: Crossref 单篇端点核日期；摘要来自 OpenAlex 单篇端点（出版商页未读，需按此口径引用）
+
+### 候选 9 · 波浪形微小通道热沉流动沸腾实验
+- 类型: 论文（同行评审）
+- 标题原文: Flow boiling heat transfer and pressure drop in a wavy minichannel heat sink: An experimental study
+- 作者/单位: Fadi Alnaimat; Abdul Hanan; Bobby Mathew ｜ Mechanical and Aerospace Engineering Department, College of Engineering, United Arab Emirates University, 15551 Al Ain, Abu Dhabi, United Arab Emirates || National Water and Energy Center, United Arab Emirates University, Al Ain, United Arab Emirates
+- 日期: 2026-12-20（Crossref created）；published-online: Crossref 未提供
+- 刊名/卷期: Thermal Science and Engineering Progress；卷 81 / 期 无；published-print 2027-01
+- 关键数字: 去离子水，进口 80/85/90 °C，质量流速 54–135 kg/(m²·s)，热流 11.61–29.67 kW/m²；h 最高 >7.45 kW/(m²·K)（90 °C、134.94、29.67 kW/m²），80 °C、53.98 时约 3.33
+- 与冷板相关性: 中偏弱 —— 热沉实验，但摘要未提电子/芯片，热流很低
+- 去重: 新增
+- 来源: https://doi.org/10.1016/j.tsep.2026.105071
+- 核验状态: Crossref 单篇端点核日期；摘要来自 OpenAlex 单篇端点（出版商页未读，需按此口径引用）
+
+### 候选 10 · 贝叶斯优化引导的双亲疏表面池沸腾实验
+- 类型: 论文（同行评审）
+- 标题原文: Bayesian optimization-guided experimental design of biphilic surfaces for enhanced pool boiling heat transfer
+- 作者/单位: Shengwei Zhao; Akiko Kaneko; Yasuyuki Takata; Biao Shen ｜ Degree Programs in Systems and Information Engineering, Graduate School of Science and Technology, the University of Tsukuba, 1-1-1 Tennodai, Tsukuba, 305-8577, Ibaraki, Japan || Institute of Systems and Information Engineering, the University of Tsukuba, 1-1-1 Tennodai, Tsukuba, 305-8577, Ibaraki, Japan || Research Center of Next Generation Refrigerant Properties (NEXT-RP), Kyushu University, Motooka 744, Nishi-ku, Fukuoka, 819-0395, Fukuoka, Japan
+- 日期: 2026-12-23（Crossref created）；published-online: Crossref 未提供
+- 刊名/卷期: International Journal of Heat and Mass Transfer；卷 277 / 期 无；published-print 2027-05
+- 关键数字: 20 个初始构型 + 11 次补充实验（7 次 EI 引导），可行候选 2847 中仅测 31；100–400 kW/m² 平均 HTC 最高 27.37 kW/(m²·K)，较最佳初始 +10.5%、较光铜 +50.8%；节距 ≤2.5 mm 组平均 HTC 高 27.0%
+- 与冷板相关性: 弱至中 —— 两相散热表面设计方法；摘要未提电子/芯片
+- 去重: 新增
+- 来源: https://doi.org/10.1016/j.ijheatmasstransfer.2026.130043
+- 核验状态: Crossref 单篇端点核日期；摘要来自 OpenAlex 单篇端点（出版商页未读，需按此口径引用）
+
+### 候选 11 · AI/HPC 数据中心低温余热的 CO2 制冷-发电复合循环
+- 类型: 论文（同行评审）
+- 标题原文: Carbon dioxide-based hybrid refrigeration–power cycle for low-temperature waste heat utilization in data centers
+- 作者/单位: Shin'ya Obara ｜ Power and Heat Energy Lab., Department of Electrical and Electronic Engineering, Kitami Institute of Technology, Koen-cho 165, Kitami, Hokkaido, 090-8507, Japan
+- 日期: 2026-12-22（Crossref created）；published-online: Crossref 未提供
+- 刊名/卷期: Applied Thermal Engineering；卷 316 / 期 无；published-print 2027-02
+- 关键数字: 50 MW 级液冷数据中心；余热 70 °C 时实际㶲效率 26–30%（常规 ORC 4–5%）；35 °C 环温覆盖约 67% 冷却电力需求；回收期约 5–6 年
+- 与冷板相关性: 弱 —— 数据中心系统级余热利用，与冷板仅间接相关（热力学仿真）
+- 去重: 新增
+- 来源: https://doi.org/10.1016/j.applthermaleng.2026.134512
+- 核验状态: Crossref 单篇端点核日期；摘要来自 OpenAlex 单篇端点（出版商页未读，需按此口径引用）
+
+### 候选 12 · 冷板间接加热的动力电池混合自加热结构
+- 类型: 论文（同行评审）
+- 标题原文: Design and Performance Study of Hybrid Self‐Heating Structure Based on Cold Plate Indirect Heating for Electric Vehicle Power Lithium Batteries
+- 作者/单位: Jiake Hu; Xuanyao Wang ｜ School of New Energy and Intelligent Connected Vehicles Anhui University of Science and Technology  Hefei China || State Key Laboratory of Digital Intelligent Technology for Unmanned Coal Mining Anhui University of Science and Technology  Huainan Anhui China
+- 日期: 2026-12-23（Crossref created）；published-online: 2026-12-23
+- 刊名/卷期: Journal of Thermal Science and Engineering Applications；卷 无 / 期 无；published-print 无；DOI 前缀为 Wiley，online-first
+- 关键数字: 预测切换控制温升速率 9.8 °C/min，较 PI 高约 6.6%（仿真）
+- 与冷板相关性: 弱 —— 冷板字面，但用途是电池低温加热
+- 去重: 新增
+- 来源: https://doi.org/10.1002/jtse.70028
+- 核验状态: Crossref 单篇端点核日期；摘要来自 OpenAlex 单篇端点（出版商页未读，需按此口径引用）
+
+### 候选 13 · 芯片模组热设计：单芯片热阻到多芯片布局优化
+- 类型: 论文（同行评审）
+- 标题原文: Thermal design of chip modules: From single-chip thermal resistance control to multi-chip layout optimization
+- 作者/单位: Rui-Qi Zhang; Ben-Hao Yin; Da Shi; Jia-Hao Zhu; Shen Du ｜ Key Laboratory of Thermo-Fluid Science and Engineering of Ministry of Education, School of Energy and Power Engineering, Xi'an Jiaotong University, Xi'an, Shaanxi 710049, China
+- 日期: 2026-12-21（Crossref created）；published-online: Crossref 未提供
+- 刊名/卷期: Applied Thermal Engineering；卷 316 / 期 无；published-print 2027-02
+- 关键数字: 摘要零获取
+- 与冷板相关性: 强（题名判断） —— 芯片模组热设计
+- 去重: 新增
+- 来源: https://doi.org/10.1016/j.applthermaleng.2026.134523
+- 核验状态: Crossref 单篇端点核日期；摘要零获取（仅凭题名字面收录，无任何数字可引）
+
+### 候选 14 · 分级穿孔丝网吸液芯铝-水均热板（高热流电子器件）
+- 类型: 论文（同行评审）
+- 标题原文: Thermal performance of aluminum–water vapor chambers with a hierarchical perforated mesh wick for high heat flux electronics
+- 作者/单位: Zhiwen Zhou; Yong Tang; Runxing Cai; Shiwei Zhang; Jianguo Lei; Heng Tang ｜ 待确认
+- 日期: 2026-12-26（Crossref created）；published-online: Crossref 未提供
+- 刊名/卷期: International Journal of Thermal Sciences；卷 235 / 期 无；published-print 2027-05
+- 关键数字: 摘要零获取（OpenAlex 尚未收录）
+- 与冷板相关性: 强（题名判断） —— 电子器件均热板
+- 去重: 新增
+- 来源: https://doi.org/10.1016/j.ijthermalsci.2026.111637
+- 核验状态: Crossref 单篇端点核日期；摘要零获取（仅凭题名字面收录，无任何数字可引）
+
+### 候选 15 · Venturi 微通道肋几何多目标优化（纳米流体、高热流电子）
+- 类型: 论文（同行评审）
+- 标题原文: Multi-Objective Optimization of Rib Geometry in Venturi Microchannels for Al₂O₃ Nanofluid Cooling of High-Heat-Flux Electronics
+- 作者/单位: Yi Jin; ping liu; Yusheng Qiu ｜ 待确认
+- 日期: 2026-12-25（Crossref created）；published-online: Crossref 未提供
+- 刊名/卷期: Thermochimica Acta；卷 无 / 期 无；published-print 2026-12；刊物不在指定清单
+- 关键数字: 摘要零获取
+- 与冷板相关性: 中（题名判断） —— 电子散热微通道
+- 去重: 新增
+- 来源: https://doi.org/10.1016/j.tca.2026.180595
+- 核验状态: Crossref 单篇端点核日期；摘要零获取（仅凭题名字面收录，无任何数字可引）
+
+### 候选 16 · SiC/GaN 功率电子可靠热界面的材料工程
+- 类型: 论文（同行评审）
+- 标题原文: Materials Engineering of Reliable Thermal Interfaces for SiC and GaN Power Electronics
+- 作者/单位: Uday M. Basheer Al-Naib ｜ Centre for Advanced Composite Materials (CACM), Universiti Teknologi Malaysia, 81310 UTM Skudai, Johor, Malaysia
+- 日期: 2026-12-23（Crossref created）；published-online: Crossref 未提供
+- 刊名/卷期: Micro and Nanostructures；卷 无 / 期 无；published-print 2026-12；刊物不在指定清单
+- 关键数字: 摘要零获取
+- 与冷板相关性: 中（题名判断） —— TIM；可能为综述（待确认）
+- 去重: 新增
+- 来源: https://doi.org/10.1016/j.micrna.2026.209095
+- 核验状态: Crossref 单篇端点核日期；摘要零获取（仅凭题名字面收录，无任何数字可引）
+
+---
+以下为 created = 2026-12-19（早于本次下达的 12-20 起点，但上期为 12-19 当天且去重索引未收）。是否纳入由调用方定。
+
+### 候选 B1 · 正弦波矩形类蜂窝复合微通道热沉（电子元件）
+- 类型: 论文（同行评审）
+- 标题原文: A sinusoidal wave rectangular honeycomb-like composite microchannel heat sink for thermal management of electronic components
+- 作者/单位: Maoqing Tang; Baojie Duan; Liang Li; Xiaojia Wang; Ankang Liu ｜ Key Laboratory of Energy Thermal Conversion and Control of Ministry of Education, School of Energy and Environment, Southeast University, Nanjing, 210096, China || Nanjing Water Purification Environmental Research Institute Co., Ltd., Nanjing, 210048, China
+- 日期: 2026-12-19（Crossref created）；published-online: Crossref 未提供
+- 刊名/卷期: Applied Thermal Engineering；卷 316 / 期 无；published-print 2027-02
+- 关键数字: 摘要零获取
+- 与冷板相关性: 强（题名判断）
+- 去重: 新增
+- 来源: https://doi.org/10.1016/j.applthermaleng.2026.134479
+- 核验状态: Crossref 单篇端点核日期；摘要零获取（仅凭题名字面收录，无任何数字可引）
+
+### 候选 B2 · CNN-LSTM-Transformer 预测 3D-IC 级联相变微通道换热
+- 类型: 论文（同行评审）
+- 标题原文: A CNN–LSTM–Transformer Model for Heat Transfer Prediction in 3D-IC Microchannel Heat Sinks with Cascade Phase Change Materials
+- 作者/单位: Ci Ao; Bo Xu; Zhenqian Chen ｜ School of Energy and Environment, Southeast University, Nanjing, PR China || Jiangsu Provincial Key Laboratory of Solar Energy Science and Technology, School of Energy and Environment, Southeast University, Nanjing, PR China
+- 日期: 2026-12-19（Crossref created）；published-online: Crossref 未提供
+- 刊名/卷期: Energy；卷 370 / 期 无；published-print 2027-01
+- 关键数字: 摘要零获取
+- 与冷板相关性: 中至强（题名判断） —— 3D-IC 微通道代理模型
+- 去重: 新增
+- 来源: https://doi.org/10.1016/j.energy.2026.143564
+- 核验状态: Crossref 单篇端点核日期；摘要零获取（仅凭题名字面收录，无任何数字可引）
+
+### 候选 B3 · TPMS 水冷通道的拓扑与胞元尺寸影响
+- 类型: 论文（同行评审）
+- 标题原文: Numerical investigation of thermal–hydraulic performance in TPMS-integrated cooling channels: Effects of topology and unit-cell size
+- 作者/单位: Soroush Masoudi; Barun K. Das; Hamed Bakhtiari; Majid Tolouei-Rad ｜ Center for Advanced Materials and Manufacturing (CAMM), School of Engineering, Edith Cowan University, Joondalup, WA, 6027, Australia || School of Engineering, Edith Cowan University, Joondalup, WA-6027, Australia
+- 日期: 2026-12-19（Crossref created）；published-online: Crossref 未提供
+- 刊名/卷期: Applied Thermal Engineering；卷 316 / 期 无；published-print 2027-02
+- 关键数字: Re=1592 时胞元 5.0→2.5 mm：Gyroid/Diamond/IWP 换热量约 +77.0%/57.2%/43.9%，压降约 +89%/125%/62%；2.5 mm Gyroid 平均 PEC 1.84
+- 与冷板相关性: 弱至中 —— 冷却通道仿真，摘要未提电子/冷板，按仿真类边界建议不收
+- 去重: 新增
+- 来源: https://doi.org/10.1016/j.applthermaleng.2026.134482
+- 核验状态: Crossref 单篇端点核日期；摘要来自 OpenAlex 单篇端点（出版商页未读，需按此口径引用）
+
+
+
+---
+## 附：查到但按边界未收（摘要零获取且题名无 chip / electronics / cold plate 字面；供维护者看）
+- 2026-12-21 · Thermal-hydraulic performance of self-organizing cooling structures inside a turning channel: Experimental and numerical investigation · https://doi.org/10.1016/j.ijheatmasstransfer.2026.130069
+- 2026-12-23 · Artificial neural network-assisted thermal prediction and multi-objective optimization of an ultra-thin heat pipe with a microchannel–nanoporous composite wick · https://doi.org/10.1016/j.ijheatmasstransfer.2026.129984
+- 2026-12-21 · InstaEvent: Event-based mapping of flow boiling instabilities and pressure drop · https://doi.org/10.1016/j.applthermaleng.2026.134397
+- 2026-12-21 · Influence of controlled air addition on thermal load-cycle behavior in an extruded aluminum pulsating heat pipe · https://doi.org/10.1016/j.applthermaleng.2026.134473
+- 2026-12-25 · Effect of evaporator-coupled phase change material on the heat transfer and temperature regulation of a pulsating heat pipe · https://doi.org/10.1016/j.applthermaleng.2026.134398
+- 2026-12-22 · Fabrication and filler-loading optimization of a novel high-thermal-conductivity epoxy adhesive incorporating diamond and copper fillers · https://doi.org/10.1016/j.applthermaleng.2026.134340
+- 2026-12-24 · Numerical investigation of the thermal and thermomechanical performance of TPMS active cooling structures · https://doi.org/10.1016/j.applthermaleng.2026.134560
+- 2026-12-21 · Microchannel cooling with nanofluids and microencapsulated phase change material slurries for thermal management and thermal runaway mitigation in large-scale lithium-ion batteries · https://doi.org/10.1016/j.applthermaleng.2026.134562
+- 2026-12-20 · Laboratory study of a grate-constrained three-dimensional pulsating heat pipe with an asymmetrically heated evaporator under anti-gravity condition · https://doi.org/10.1016/j.icheatmasstransfer.2026.113471
+- 2026-12-22 · Thermo-hydraulic characteristics of confined jet impingement cooling with an inclined orifice plate · https://doi.org/10.1016/j.icheatmasstransfer.2026.113477
+- 2026-12-22 · AlGaN barrier composition design for GaN HEMTs based on thermal-SOA and added-resistance margins · https://doi.org/10.1016/j.icheatmasstransfer.2026.113491
+- 2026-12-23 · Stage-dependent pool boiling enhancement of HFE-7100 on nanosecond-laser hierarchical surfaces · https://doi.org/10.1016/j.icheatmasstransfer.2026.113501
+- 2026-12-24 · Subcooled flow boiling heat transfer and interlayer gap effects in an ultrathin manifold micro pin-fin channel heat sink · https://doi.org/10.1016/j.icheatmasstransfer.2026.113476
+- 2026-12-24 · Tailoring GO self-assembled surfaces by thermal deposition for enhanced saturated pool boiling performance · https://doi.org/10.1016/j.icheatmasstransfer.2026.113511
+- 2026-12-24 · Thermo-hydraulic optimisation of a parallel microchannel heat sink using experiments, CFD, and surrogate-based design · https://doi.org/10.1016/j.ijthermalsci.2026.111622
+- 2026-12-24 · Thermal performance of manifold microchannel liquid cooling for BESS under dynamic grid frequency regulation conditions · https://doi.org/10.1016/j.ijthermalsci.2026.111597
+- 2026-12-26 · Deep learning-based identification of multi-heating configuration in pool boiling via bubble behavior analysis · https://doi.org/10.1016/j.tsep.2026.105077
+- 2026-12-23 · Effect of target curvature on heat-transfer uniformity in confined slot-jet impingement: a CFD-driven surrogate and multi-objective design study · https://doi.org/10.1016/j.ijheatfluidflow.2026.110904
+- 2026-12-22 · Studies on heat transfer enhancement of V-ribs in a pin fin channel · https://doi.org/10.1016/j.ijheatfluidflow.2026.110891
+- 2026-12-19 · A decoupled method for IGBT junction temperature estimation and bond wire lift-off detection based on on-state Kelvin emitter voltage · https://doi.org/10.1016/j.microrel.2026.116387
+- 2026-12-22 · Boundary-constrained multi-objective optimization of Al bond wires in SiC power devices using a calibrated probabilistic surrogate · https://doi.org/10.1016/j.microrel.2026.116384
+- 2026-12-19 · Electro-Thermal-Hydrodynamic Performance of Battery Modules for Frequency Regulation Under Single-Phase Forced Immersion Cooling · https://doi.org/10.1016/j.energy.2026.143606
+- 2026-12-19 · An interpretable ensemble model for high-accuracy thermal-hydraulic performance forecasting of modified manifold microchannel heat sink · https://doi.org/10.1016/j.ijthermalsci.2026.111618
+- 2026-12-19 · Flow and heat transfer characteristics of gyroid and diamond TPMS arrays: Effects of cell size and wall thickness · https://doi.org/10.1016/j.ijthermalsci.2026.111607
+- 2026-12-19 · Tangential jet driven boiling enhancement on tubular surfaces: Experimental investigation of bubble dynamics and thermo-hydraulic characteristics · https://doi.org/10.1016/j.ijheatmasstransfer.2026.130045
+
+其中最值得维护者人工开页复核的：113476（超薄歧管微针肋流动沸腾，四川大学）、111622（并联微通道热沉实验+CFD+代理，IIT Madras/ISRO）、116387（IGBT 结温估计与键合线脱落检测）、113491（GaN HEMT 势垒热设计）。
+
+有摘要但摘要未涉及冷板/芯片/电子散热、未收：130028（气泡智能体核态池沸腾模型，10.1016/j.ijheatmasstransfer.2026.130028）、110861（移动热壁缝隙射流 LES）、105055（电池浸没冷却仿真）。130031（声子 BTE 反问题 PINN，12-19）有 arXiv 预印本 https://arxiv.org/abs/2606.25793 ，与冷板弱，未收。
+
+## 扫描说明
+- 扫法：Crossref created 过滤 2026-12-19 至 12-26，按刊 ISSN 扫 IJHMT、ATE、ECM、IJTS、ICHMT、CSTE、TSEP、IJHFF、ETFS、Microelectronics Reliability、Applied Energy、Energy、IJ Refrigeration、TCPMT 等；另用题名相关度检索（每个 query 仅取前 80 条）补其他刊。
+- ASME：prefix 10.1115 在 12-19 至 12-26 返回 0 条，本期未检出 ASME JEP / J. Heat Mass Transfer 新增。
+- TCPMT：窗口内 6 条，仅候选 1 与热管理直接相关。
+- 盲区：10.1016 全前缀拉取被 Crossref 429 限流中断，故清单外 Elsevier 刊物覆盖不完整。sciencedirect 不可达，Elsevier 多数无摘要。
+- 去重：候选 DOI 与 reported-index.md 逐条比对，无命中。
+- 指定刊物的 Elsevier 候选大多已预挂 2027 年卷号（无期号、Crossref 无 published-online），按「未来印本卷期的 in-press」处理；候选 15、16 的 published-print 为 2026-12。
